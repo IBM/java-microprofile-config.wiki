@@ -52,7 +52,7 @@ The application in this repository demonstrates the features of the [MicroProfil
 
 ## Included components
 * [MicroProfile Config API](http://microprofile.io/project/eclipse/microprofile-config): Configuration for MicroProfile
-* [Open Liberty](https://openliberty.io/): Open Liberty provides developers with proven Java EE 7 technology and the latest MicroProfile capabilities for building microservices. 
+* [Open Liberty](https://openliberty.io/): Open Liberty is an open source implementation of Eclipse MicroProfile and Java EE from IBM. It is the foundation of the WebSphere Liberty app server. 
 * [MicroProfile](http://microprofile.io): Optimize Enterprise Java for a microservices architecture.
 * [JAX-RS](http://cxf.apache.org/docs/jax-rs.html): Java API for RESTful Web Services or JAX-RS is an API specifications for creating web services using the Representational State Transfer (REST) architectural pattern.
 
