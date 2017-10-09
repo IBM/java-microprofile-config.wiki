@@ -42,13 +42,19 @@ The application in this repository demonstrates the features of the [MicroProfil
 
 ![](images/architecture.png)
 
-1. xx
-1. xx
+1. User makes a REST request to the Open Liberty server.
+2. JAX-RS directs the request to the application.
+3. The application requests configuration data from the Open Liberty server via the MicroProfile Config API.
+4. The Open Liberty server consults the Config Sources for configuration data.
+5. The Open Liberty server consults the Converters to convert the configuration data into the desired types.
+6. The application responds to the JAX-RS request with a JSON result.
+7. The Open Liberty server delivers the response to the user.
 
 ## Included components
-- [MicroProfile Config API](http://microprofile.io/project/eclipse/microprofile-config): Configuration for MicroProfile
-- [Open Liberty](https://openliberty.io/): Open Liberty provides developers with proven Java EE 7 technology and the latest MicroProfile capabilities for building microservices. 
-- [MicroProfile](http://microprofile.io): Optimize Enterprise Java for a microservices architecture.
+* [MicroProfile Config API](http://microprofile.io/project/eclipse/microprofile-config): Configuration for MicroProfile
+* [Open Liberty](https://openliberty.io/): Open Liberty provides developers with proven Java EE 7 technology and the latest MicroProfile capabilities for building microservices. 
+* [MicroProfile](http://microprofile.io): Optimize Enterprise Java for a microservices architecture.
+* [JAX-RS](http://cxf.apache.org/docs/jax-rs.html): Java API for RESTful Web Services or JAX-RS is an API specifications for creating web services using the Representational State Transfer (REST) architectural pattern.
 
 ## Featured technologies
 * [Java](https://java.com/): A secure, object-oriented programming language for creating applications.
