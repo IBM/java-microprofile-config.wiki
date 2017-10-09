@@ -1,10 +1,10 @@
 ## Short Name
 
-Use the MicroProfile Config APIs to configure your application
+Use Eclipse MicroProfile Config to configure your application
 
 ## Short Description
 
-Applications generally need to be configured when deployed. Use MicroProfile Config to easily configure your application from a variety of configuration sources such as system properties and the environment properties.
+Applications generally need to be configured when deployed. Use Eclipse MicroProfile Config to easily configure your application from a variety of configuration sources such as system properties and the system environment variables.
 
 ## Offering Type
 
@@ -36,7 +36,7 @@ N/A
 
 # Overview
 
-The application in this repository demonstrates the features of the [MicroProfile Config API](http://microprofile.io/project/eclipse/microprofile-config) on [Open Liberty](https://openliberty.io/). The code includes using dependency injection to receive configuration include dynamic configuration and converters.
+The application in this repository demonstrates the features of the [MicroProfile Config API](http://microprofile.io/project/eclipse/microprofile-config) on [Open Liberty](https://openliberty.io/). The code includes using dependency injection to receive configuration including dynamic configuration and converters.
 
 # Flow
 
