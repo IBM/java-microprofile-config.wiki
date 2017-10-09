@@ -40,7 +40,10 @@ The application in this repository demonstrates the features of the [MicroProfil
 
 # Flow
 
-Include a link to the architecture diagram and the steps describing how the pieces interact with each other in a numbered list.
+![](images/architecture.png)
+
+1. xx
+1. xx
 
 ## Included components
 - [MicroProfile Config API](http://microprofile.io/project/eclipse/microprofile-config): Configuration for MicroProfile
