@@ -61,7 +61,7 @@ The application in this repository demonstrates the features of the [MicroProfil
 
 ## Blog
 
-Create an accompanying blog in Wordpress and save it as a draft. Post the link here. If you are unable to log into Wordpress, then simply create the blog in this section.
+See <https://github.com/IBM/java-microprofile-config/wiki/Blog>.
 
 ## Links
 
