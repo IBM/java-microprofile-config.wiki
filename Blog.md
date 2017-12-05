@@ -8,7 +8,7 @@ The MicroProfile Config specification is based upon the Contexts and Dependency 
 
 ## Sources of Configuration Information
 
-Configuration information for your microservice can come from different locations and come in different formats. For example, system properties and environment variables are commonly used as are properties files or resources, XML files or resources, and even data sources such as a database. In the MicroProfile Config specification, these sources of configuration data are called ConfigSources. All implementations of MicroProfile Config, such as the implementation included in [Open Liberty](https://openliberty.io/), support the required ConfigSources of the system properties, the environment variables, and the properties resource `META-INF/microprofile-config.properties` found on the classpath of the microservice implementation.
+Configuration information for your microservice can come from different locations and come in different formats. For example, system properties and environment variables are commonly used as properties files or resources, XML files or resources, and even data sources such as a database. In the MicroProfile Config specification, these sources of configuration data are called ConfigSources. All implementations of MicroProfile Config, such as the implementation included in [Open Liberty](https://openliberty.io/), support the required ConfigSources of the system properties, the environment variables, and the properties resource `META-INF/microprofile-config.properties` found on the classpath of the microservice implementation.
 
 Since the same configuration property could be defined in multiple ConfigSources, a prioritization can be used to determine which ConfigSource is used for the configuration property value. The default prioritization has system properties before environment variables before the properties resource `META-INF/microprofile-config.properties`. This means you can supply some default configuration in the properties resource `META-INF/microprofile-config.properties` packages with your microservice implementation. Then the system properties and environment variables can be used to replace some or all of the configuration with more specific configuration for the current deployment of your microservice implementation.
 
@@ -16,9 +16,9 @@ Sometimes configuration information can change dynamically. Microservice impleme
 
 ## Type Safety of Configuration Information
 
-While ConfigSources supply configuration values as Strings, your microservice implementation will often need your configuration information in data types other than String. The MicroProfile Config specification supports Converters which convert String values to many standard Java types including all the primitives and their wrapper types, a number of time-based types and URL.
+While ConfigSources supply configuration values as Strings, your microservice implementation will often need your configuration information in data types other than String. The MicroProfile Config specification supports converters which convert String values to many standard Java types including all the primitives and their wrapper types, a number of time-based types and URL.
 
-Your microservice implementation can also provide custom Converters to handle conversion to any types not already covered by the required Converters.
+Your microservice implementation can also provide custom converters to handle conversion to any types not already covered by the required converters.
 
 ***
 
